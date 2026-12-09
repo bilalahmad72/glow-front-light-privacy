@@ -1,9 +1,9 @@
 # Glow Front Light - Privacy Policy
 
 Privacy policy for **Glow Front Light** (Android, `com.newapp.torchflash`), published by Appo Soft.
-(The repo keeps its original name because this URL is already set on the Play listing.)
 
-**Live page:** https://bilalahmad72.github.io/torch-flash-privacy/
+
+**Live page:** https://bilalahmad72.github.io/glow-front-light-privacy/
 
 Use this URL in Google Play Console:
 - App content > Privacy policy
